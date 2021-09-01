@@ -17,9 +17,8 @@ The number that shows the chronological sequence on the geological structures in
 Structures compatible to process in this application are normal, intrusion, fault (diverse forms) and discordancy. For each one the mentioned structure, the table have to be complete in a specific way:
 
 * *normal*
-
- - top_layer: (mandatory)
- - bottom_layer: (mandatory)
+    - top_layer: (mandatory)
+    - bottom_layer: (mandatory)
 			
 * intrusion
 
