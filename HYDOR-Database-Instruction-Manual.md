@@ -18,13 +18,13 @@ Structures compatible to process in this application are normal, intrusion, faul
 
 * normal
 
->top_layer: (mandatory)
->bottom_layer: (mandatory)
+- top_layer: (mandatory)
+- bottom_layer: (mandatory)
 			
 * intrusion
 
->top_layer: leave empty (blank) - (mandatory)
->bottom_layer: choose the unit name - (mandatory)
+- top_layer: leave empty (blank) - (mandatory)
+- bottom_layer: choose the unit name - (mandatory)
 * fault 
 
 (information have to be completed in fault_table and Borehole_(Sub)Units
