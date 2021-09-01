@@ -5,7 +5,7 @@ the X coordination of boreholes have to be increasing.
 
 ---
 ---
-**cross_section variables**
+# **cross_section variables**
 
 **18 variables:**
 
