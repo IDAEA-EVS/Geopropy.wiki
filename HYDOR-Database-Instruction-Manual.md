@@ -1,12 +1,12 @@
 ***Instruction manual to complete the new tables added to HYDOR Database:***
 
-**change in Borehole_(Sub)Units/Lithology table**
+# **Borehole_(Sub)Units/Lithology table**
 
 In points that there is a fault in a borehole, Top_Depth and Bottom_Depth have to be equal, and same as the depth of the fault point. the (Sub)Units field have to be chosen as 'fault'.
 
 ---
 ---
-***Borehole_Chronopriority***
+# ***Borehole_Chronopriority***
 
 **prority_number**: (mandatory)
 
@@ -41,7 +41,7 @@ Structures compatible to process in this application are normal, intrusion, faul
 In case additional information about the angle of a layer needed, program will use this angle (in degree).
 
 ---
-***fault_table***
+# ***fault_table***
 
 **priority_number**:
 
@@ -65,7 +65,7 @@ Have to be set to 'fault'
 
 ---
 ---
-***Topo_points***
+# ***Topo_points***
 
 This table saves the available surface points information
 
